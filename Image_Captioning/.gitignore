@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+.env/
+
+# Environment / Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Testing / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# AI / ML model files
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+
+# Dataset files
+datasets/
+dataset/
+data/
+*.csv
+*.zip
+
+# Generated files
+outputs/
+output/
+results/
+runs/
+
+# Cache
+.cache/
+huggingface/
+transformers_cache/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Secrets / API keys
+*.key
+*.pem
+secrets.json
+credentials.json

@@ -1,0 +1,46 @@
+/* -----------------------------------------
+   Global reset + base theme tokens
+   Black + Bottle Green color theme
+----------------------------------------- */
+
+:root {
+  --color-bg: #0a0c0a;          /* very dark, near-black background */
+  --color-surface: #12160f;      /* slightly lifted surface (board, cards) */
+  --color-bottle-green: #1f3d2b; /* primary dark green accent */
+  --color-green-light: #4caf6f;  /* lighter green: buttons, borders, active */
+  --color-green-bright: #7ee2a8; /* brightest green: winning cells, highlights */
+  --color-text: #eef3ee;         /* main text, high contrast on black */
+  --color-text-muted: #93a396;   /* secondary text */
+  --color-danger: #d97757;
+
+  --radius: 10px;
+  --font-main: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--color-green-bright);
+  outline-offset: 2px;
+}
